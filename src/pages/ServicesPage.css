@@ -3,6 +3,13 @@
 @media(max-width:650px){.solutions-hero{padding-top:125px}.solutions-hero h1{font-size:47px}.solutions-actions{flex-direction:column}.solution-orbit{width:620px;height:400px;margin:10px 0 -20px -140px;transform:scale(.62);transform-origin:top center}.solution-tabs{display:flex;overflow:auto}.solution-tabs button{flex-shrink:0}.solution-feature{padding:25px;gap:30px}.feature-copy h2{font-size:31px}.feature-modules{grid-template-columns:1fr}.architecture-map{height:420px;transform:scale(.78);margin:0 -70px}.engagement-grid{grid-template-columns:1fr}.engagement-grid p{min-height:0}.solution-stack>.site-shell{display:block}.solution-stack div div{margin-top:18px}.solutions-cta>div>div>div{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.solutions-hero *, .architecture-map *{animation:none!important}}
 
+/* Contain the complete orbit in the right column on 13–14 inch laptops. */
+@media (min-width:1001px) and (max-width:1366px){
+  .solutions-hero{padding-top:clamp(112px,14svh,145px);padding-bottom:clamp(28px,5svh,52px);min-height:100svh}
+  .solutions-hero-layout{min-height:min(600px,calc(100svh - clamp(140px,19svh,197px)))}
+  .solution-orbit{margin-right:0;transform:scale(.9);transform-origin:center right}
+}
+
 .feature-modules>div>a{display:grid;grid-template-columns:42px 1fr;align-items:center;color:inherit}
 .feature-modules>div>a>span{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;color:#6d28d9;background:#ede9fe}
 .feature-modules>div>a>svg{position:absolute;right:13px;top:13px;width:13px;color:#94a3b8}
