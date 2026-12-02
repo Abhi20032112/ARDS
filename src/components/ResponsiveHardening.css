@@ -51,6 +51,35 @@ section,header,footer,main{width:100%;max-width:100%}.site-shell,.site-shell>*{m
   .mobile-menu>div a{min-height:48px}
 }
 
+/* Shared design tokens and focused audit refinements. */
+:root{
+  --text-xs:.75rem;--text-sm:.875rem;--text-base:1rem;--text-lg:1.125rem;--text-xl:1.25rem;--text-2xl:1.5rem;--text-3xl:1.875rem;--text-4xl:2.25rem;--text-5xl:3rem;--text-6xl:3.75rem;
+  --text-primary:#111827;--text-secondary:#475569;--text-muted:#64748b;--text-subtle:#94a3b8;--text-inverse:#fff;--text-accent:#6d28d9;--text-success:#16a34a;--text-warning:#b45309;--text-danger:#be123c;
+  --radius-sm:6px;--radius-md:10px;--radius-lg:14px;--radius-xl:20px;--radius-2xl:28px;--radius-full:9999px;
+}
+body{color:var(--text-primary)}
+.btn,.consult-btn,.cinema-btn{min-height:44px;border-radius:var(--radius-md);font-size:var(--text-sm);line-height:1.25}
+.btn:active,.consult-btn:active,.cinema-btn:active{transform:translateY(1px)}
+.btn[disabled],.consult-btn[aria-disabled="true"],.cinema-btn[aria-disabled="true"]{cursor:not-allowed;opacity:.55}
+.logo-strip>span{font-size:var(--text-sm);color:var(--text-muted)}
+.why-grid p,.case-grid p{font-size:var(--text-sm);line-height:1.55;color:var(--text-muted)}
+.case-grid article>span{font-size:var(--text-xs);letter-spacing:.08em}
+.demo-tabs{gap:4px;border:1px solid #dbe2ed;border-radius:var(--radius-lg)}
+.demo-tabs button{min-height:44px;border:1px solid transparent;border-radius:var(--radius-md);font-size:var(--text-sm);transition:color .2s,background .2s,border-color .2s,box-shadow .2s}
+.demo-tabs button:not(.active){color:#475569;background:#fff;border-color:#dbe2ed}
+.demo-tabs button:not(.active):hover{color:#6d28d9;border-color:#c4b5fd;background:#faf7ff}
+.demo-tabs button.active{color:#5b21b6;background:#fff;border-color:#c4b5fd;box-shadow:0 4px 12px #17255414}
+.demo-stage:focus-visible{outline:3px solid rgba(37,99,235,.75);outline-offset:4px}
+.process b{font-size:var(--text-xs);letter-spacing:.08em}
+.process span{width:18px;height:18px;margin:16px 0;border-width:4px;box-shadow:0 0 0 4px #f5f3ff}
+.process>div:not(:last-child):after{top:48px;height:2px;background:#c4b5fd}
+.process h3{font-size:var(--text-base);font-weight:600}
+.roi{grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:2rem}
+.slider-row label{font-size:var(--text-sm)}
+.roi-result>span,.roi-result p{font-size:var(--text-sm)}
+.roi-result small{font-size:var(--text-xs);line-height:1.5}
+@media(max-width:900px){.roi{grid-template-columns:1fr;gap:1.5rem}.process>div:not(:last-child):after{display:none}}
+
 @media(max-width:900px){
   .solutions-hero-layout,.company-hero-layout,.insights-hero-layout,
   .featured-layout,.solution-feature,.architecture-section>.site-shell{
@@ -279,3 +308,13 @@ section,header,footer,main{width:100%;max-width:100%}.site-shell,.site-shell>*{m
     animation:none!important;
   }
 }
+
+/* Final overrides are intentionally last so the audit scale wins over legacy values. */
+.btn,.consult-btn,.cinema-btn{font-size:var(--text-sm)}
+.demo-tabs button{font-size:var(--text-sm)}
+.why-grid p,.case-grid p{font-size:var(--text-sm);line-height:1.55}
+.case-grid article>span{font-size:var(--text-xs)}
+.process b{font-size:var(--text-xs)}
+.process h3{font-size:var(--text-base)}
+.roi{grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:2rem}
+@media(max-width:900px){.roi{grid-template-columns:1fr;gap:1.5rem}}

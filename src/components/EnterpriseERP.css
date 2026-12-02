@@ -693,3 +693,23 @@
     width: auto;
   }
 }
+
+/* Readable dashboard presentation: this is a product preview, not a scaled screenshot. */
+.erp-heading > span{font-size:var(--text-xs);color:var(--text-accent)}
+.erp-heading p{font-size:var(--text-base);color:var(--text-muted)}
+.erp-module-title small,.erp-module-panel input,.erp-module-list button,.erp-role select{font-size:var(--text-xs)}
+.erp-role small,.erp-all-note,.erp-live-panel > header span,.erp-live-panel > header b,.erp-live-head small{font-size:var(--text-xs)}
+.erp-live-head p{font-size:var(--text-sm);line-height:1.5;color:var(--text-muted)}
+.erp-live-head button{min-height:40px;border-radius:var(--radius-md);font-size:var(--text-xs)}
+.erp-operation-chips span,.erp-live-stats span,.erp-live-stats small,.erp-trend > div:first-child,.erp-health > span,.erp-health small,.erp-health > b,.erp-flow span{font-size:var(--text-xs)}
+.erp-panel-title span,.erp-panel-title small,.erp-approval-queue b,.erp-approval-queue small,.erp-approval-queue em,.erp-security-score b,.erp-security-score small,.erp-audit-panel li,.erp-audit-panel li b,.erp-system-bar{font-size:var(--text-xs)}
+.erp-recent > div span,.erp-recent > div small,.erp-recent article b,.erp-recent article span,.erp-recent article em{font-size:var(--text-xs)}
+.erp-trend,.erp-health{border-radius:var(--radius-lg)}
+.erp-live-stats article,.erp-recent,.erp-approval-queue,.erp-audit-panel{border-radius:var(--radius-lg)}
+.erp-operation-chips span{border-radius:var(--radius-full)}
+@media (max-width:600px){
+  .erp-live-panel main{padding:16px}
+  .erp-live-head p{font-size:var(--text-xs)}
+  .erp-operation-chips span{min-height:38px;align-items:center}
+  .erp-recent article{gap:7px}
+}

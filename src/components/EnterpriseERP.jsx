@@ -448,7 +448,7 @@ export default function EnterpriseERP() {
             </div>
             <div className="erp-role">
               <small>VIEWING AS</small>
-              <select value={role} onChange={(e) => setRole(e.target.value)}>
+              <select aria-label="Viewing ERP as" value={role} onChange={(e) => setRole(e.target.value)}>
                 <option>Administrator</option>
                 <option>Department Head</option>
                 <option>Finance Officer</option>
@@ -458,6 +458,7 @@ export default function EnterpriseERP() {
             <label>
               <I.Search />
               <input
+                aria-label="Find an ERP module"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Find a module"
@@ -468,6 +469,7 @@ export default function EnterpriseERP() {
                 const M = modules[name].icon || I.Blocks;
                 return (
                   <button
+                    type="button"
                     key={name}
                     className={active === name ? "active" : ""}
                     onClick={() => setActive(name)}
@@ -515,7 +517,7 @@ export default function EnterpriseERP() {
                       Live operations, approvals and insights in one clear view.
                     </p>
                   </div>
-                  <button onClick={exportModule}>
+                  <button type="button" onClick={exportModule}>
                     <I.Download /> Export CSV
                   </button>
                 </div>
