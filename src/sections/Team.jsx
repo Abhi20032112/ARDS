@@ -1,9 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Users, Code } from 'lucide-react';
+import { Users } from 'lucide-react';
 
 import vikrant from '../assets/Vikrant.jpeg';
-import abhijeet from '../assets/Abhijeet.jpeg';
 
 const Team = () => {
   const teamMembers = [
@@ -14,14 +13,6 @@ const Team = () => {
       image: vikrant,
       description: 'Visionary leader with 5+ years in digital marketing, driving innovation and growth for Alpenrose Digital Solutions.',
       icon: Users
-    },
-    {
-      id: 2,
-      name: 'Abhijeet M Mishra',
-      role: 'Lead Software Engineer',
-      image: abhijeet,
-      description: 'Technical expert ensuring seamless digital infrastructure and exceptional client support.',
-      icon: Code
     },
   ];
 

@@ -6,7 +6,6 @@ import { ArrowRight, Users, Award, TrendingUp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import AnimatedNumber from '@/components/AnimatedNumber';
 import vikrantImage from '../assets/Vikrant.jpeg';
-import abhiImage from '../assets/Abhijeet.jpeg';
 
 const TeamPage = () => {
   const fadeIn = {
@@ -18,17 +17,16 @@ const TeamPage = () => {
 
   const teamMembers = [
     { name: "Vikrant Mishra", role: "Founder", image: vikrantImage, bio: "Visionary leader with expertise in digital strategy and brand development." },
-    { name: "Abhijeet M Mishra", role: "Lead Software Engineer", image: abhiImage, bio: "Leads software architecture and engineering across ARDS products and client platforms." },
   ];
 
   return (
     <>
       <Helmet>
         <title>Technology Leadership Team | Alpenrose Digital Solutions</title>
-        <meta name="description" content="Meet the expert digital marketing team in Patna, Bihar. Learn about our founders Vikrant Mishra and Abhijeet M Mishra, dedicated to your digital success." />
+        <meta name="description" content="Meet the expert digital marketing team in Patna, Bihar, dedicated to your digital success." />
         <meta name="keywords" content="top SEO company Patna, digital marketing agency Patna, best digital marketing agency Patna, marketing agency Bihar, digital marketing services Patna" />
         <meta property="og:title" content="Digital Marketing Team Patna | Alpenrose Digital Solutions" />
-        <meta property="og:description" content="Meet the expert digital marketing team in Patna, Bihar. Learn about our founders Vikrant Mishra and Abhijeet M Mishra, dedicated to your digital success." />
+        <meta property="og:description" content="Meet the expert digital marketing team in Patna, Bihar, dedicated to your digital success." />
         <meta property="og:image" content="/src/assets/logo.png" />
         <meta property="og:url" content="https://alpenrose-digital.com/team" />
         <meta name="twitter:card" content="summary_large_image" />
@@ -52,11 +50,6 @@ const TeamPage = () => {
                   "@type": "Person",
                   "name": "Vikrant Mishra",
                   "jobTitle": "Founder"
-                },
-                {
-                  "@type": "Person",
-                  "name": "Abhijeet M Mishra",
-                  "jobTitle": "Lead Software Engineer"
                 }
               ]
             }
@@ -132,7 +125,7 @@ const TeamPage = () => {
                     <Users className="h-8 w-8 text-white" />
                   </div>
                   <div className="text-4xl font-bold text-gray-900 mb-2">
-                    <AnimatedNumber value={2} suffix="" />
+                    <AnimatedNumber value={1} suffix="" />
                   </div>
                   <h4 className="text-xl font-bold text-gray-900 mb-4">Core Team Members</h4>
                   <p className="text-gray-600">
